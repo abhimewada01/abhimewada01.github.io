@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abhishek Mewada | Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Abhishek Mewada — Aspiring Software Developer & Web Developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-elevate>
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Go to top">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <span class="brand-text">Abhishek Mewada</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav">
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+          <span class="sr-only">Open menu</span>
+        </button>
+
+        <ul class="nav-links" id="desktopNav">
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#certifications">Certifications</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+      <div class="container mobile-nav-inner">
+        <a class="mobile-link" href="#about">About</a>
+        <a class="mobile-link" href="#skills">Skills</a>
+        <a class="mobile-link" href="#projects">Projects</a>
+        <a class="mobile-link" href="#certifications">Certifications</a>
+        <a class="mobile-link" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Aspiring Software Developer | Web Developer</p>
+          <h1 class="hero-title">Abhishek Mewada</h1>
+          <p class="hero-subtitle">
+            B.Tech Computer Science student focused on building clean, modern web experiences and learning backend development with Django.
+          </p>
+          <p class="meta">
+            <span class="meta-item">
+              <span class="meta-dot" aria-hidden="true"></span>
+              Sehore, Madhya Pradesh, India
+            </span>
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="https://github.com/abhimewada01" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn btn-secondary" href="https://www.linkedin.com/in/abhishek-mewada-b436b7303" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="btn btn-ghost" href="./resume.pdf" target="_blank" rel="noopener">Resume</a>
+          </div>
+        </div>
+
+        <div class="hero-card reveal" aria-hidden="true">
+          <div class="hero-card-inner">
+            <div class="chip">Open to opportunities</div>
+            <div class="hero-card-title">Developer Portfolio</div>
+            <div class="hero-card-text">Projects • Skills • Contact</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-lead">
+            I am a B.Tech Computer Science student passionate about web development and software engineering. I enjoy building modern web applications and continuously learning new technologies. Currently I am learning Django to build backend web applications.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Skills</h2>
+          <p class="section-lead">A quick snapshot of the tools and technologies I work with.</p>
+        </div>
+
+        <div class="grid grid-2 grid-4">
+          <article class="card reveal">
+            <h3 class="card-title">Programming</h3>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">SQL</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="card-title">Web Development</h3>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="card-title">Backend</h3>
+            <div class="tags">
+              <span class="tag tag-soft">Django (Learning)</span>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <h3 class="card-title">Tools</h3>
+            <div class="tags">
+              <span class="tag">Git</span>
+              <span class="tag">GitHub</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">Figma</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Projects</h2>
+          <p class="section-lead">A few projects that showcase my interest in building practical web applications.</p>
+        </div>
+
+        <div class="grid grid-2">
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <h3 class="card-title">Movie Recommendation Web App</h3>
+              <span class="pill">Frontend</span>
+            </div>
+            <p class="card-text">
+              Built using HTML, CSS, JavaScript and the TMDB API. Allows users to search and explore movies with a clean UI.
+            </p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag tag-soft">TMDB API</span>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-small btn-secondary" href="https://github.com/abhimewada01" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+
+          <article class="card project-card reveal">
+            <div class="project-top">
+              <h3 class="card-title">Student Management System</h3>
+              <span class="pill">Backend</span>
+            </div>
+            <p class="card-text">
+              Built using Python Django and SQLite. Supports CRUD operations for managing student records.
+            </p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Django</span>
+              <span class="tag">SQLite</span>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-small btn-secondary" href="https://github.com/abhimewada01" target="_blank" rel="noopener">GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Certifications</h2>
+          <p class="section-lead">View my certificates and achievements.</p>
+        </div>
+
+        <div class="card reveal cert-card">
+          <div class="cert-copy">
+            <h3 class="card-title">Certificate Folder</h3>
+            <p class="card-text">All certificates are organized in a single folder for easy review.</p>
+          </div>
+          <div class="cert-actions">
+            <a class="btn btn-primary" href="https://drive.google.com/drive/folders/1ypaqA9adUKN1DezzOVj9kdBupTDxxqVw" target="_blank" rel="noopener">Open Certificates</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Contact</h2>
+          <p class="section-lead">Want to connect? I’m happy to discuss internships, projects, and learning opportunities.</p>
+        </div>
+
+        <div class="grid grid-2 contact-grid">
+          <a class="card contact-card reveal" href="mailto:abhishekmewada9119@gmail.com">
+            <div class="icon" aria-hidden="true">✉</div>
+            <div>
+              <div class="card-kicker">Email</div>
+              <div class="card-strong">abhishekmewada9119@gmail.com</div>
+            </div>
+          </a>
+
+          <a class="card contact-card reveal" href="tel:+919522661732">
+            <div class="icon" aria-hidden="true">☎</div>
+            <div>
+              <div class="card-kicker">Phone</div>
+              <div class="card-strong">+91-9522661732</div>
+            </div>
+          </a>
+        </div>
+
+        <div class="social reveal" aria-label="Social links">
+          <a class="social-link" href="https://github.com/abhimewada01" target="_blank" rel="noopener">GitHub</a>
+          <a class="social-link" href="https://www.linkedin.com/in/abhishek-mewada-b436b7303" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-text">© <span id="year"></span> Abhishek Mewada. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <script src="./script.js"></script>
+</body>
+</html>
